@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>google-drive clone</title>
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <!--header part-->
+    <div class="flex gap-40 justify-between">
+        <div>
+            <ul class="flex p-2 gap-2 ml-[10px]">
+                <li><img src="https://cdn-icons-png.flaticon.com/256/733/733554.png" alt="drive logo " class="w-10"></li>
+                <li class="text-2xl mt-[5px] text-gray-500"><u>Drive</u></li>
+            </ul>
+        </div>
+
+        <div class=" h-[15px] mt-[16px] relative  ">
+            <ul class="flex">
+                
+           <li><span class="absolute inset-y-0  flex pl-3 mt-3.5 text-gray-700" ><i class="fa-solid fa-magnifying-glass "></i></span> <input type="text" placeholder="Search in Drive" class="w-[600px] border-[0.1px] rounded-full placeholder:text-gray-800 placeholder:pl-[40px] relative pl-10 pr-4 h-[40px]"></li>
+            </ul>
+        </div>
+
+        <div class="flex ml-[20px] mt-[16px] mr-5">
+            <ul class="flex gap-5">
+                <li class="text-2xl hover:bg-gray-200 hover:rounded-full hover:w-9 hover:h-9 items-center gap-20"><i class="fa-solid fa-plus"></i></li>
+                <li class="text-2xl hover:bg-gray-200 hover:rounded-full hover:w-9 hover:h-9 items-center gap-20"><i class="fa-solid fa-gear"></i></li>
+                <li class="text-2xl hover:bg-gray-200 hover:rounded-full hover:w-9 hover:h-9 items-center gap-20"><i class="fa-regular fa-star"></i></li>
+                <li class="text-2xl hover:bg-gray-200 hover:rounded-full hover:w-9 hover:h-9 items-center gap-20"><i class="fa-regular fa-square"></i></li>
+                <li class="text-2xl hover:bg-gray-900 hover:rounded-full hover:w-9 hover:h-9 items-center gap-20"><p class="  bg-gray-500 rounded-full p-1 h-8 w-8 justify-center items-center flex">u</p></li>
+            </ul>
+
+        </div>
+    </div>
+    <!--header part complete-->
+    
+    
+    <!--left side   -->
+<div class="flex  mt-2 ml-5 gap-">
+    
+   <div class="flex flex-col mt-2 ml-5 gap-5">
+    <!--new box -->
+    <div class=" text-2xl bg-gray-200 h-15 w-30 mt-2  text-center justify-center items-center flex  rounded-2xl">
+       <p class="mt-1"> + New</p> 
+    </div>
+    <div class="">
+     <ul class="flex flex-col gap-2">
+        <li class=" flex ml-3 hover:bg-gray-300 hover:rounded-[2vw]"> <i class="fa-solid fa-house mt-1 "></i><p class="text-[15px] ml-2">Home</p></li>
+        <li class=" flex hover:bg-gray-300 hover:rounded-[2vw]"> <i class="fa-solid fa-angle-right mt-2 text-[10px]"></i><i class="fa-brands fa-google-drive mt-1"></i><p class="ml-2 ">My Drives</p></li>
+        <li class=" flex hover:bg-gray-300 hover:rounded-[2vw]"> <i class="fa-solid fa-angle-right mt-2 text-[10px]"></i><i class="fa-solid fa-computer mt-1"></i><p class="ml-2">Computers</p></li>
+    </ul>
+   </div>
+   <div>
+     <ul class="flex flex-col gap-2">
+        <li class=" flex ml-3 hover:bg-gray-300 hover:rounded-[2vw] "> <i class="fa-solid fa-user mt-1"></i><p class="text-[15px] ml-2">Share With me</p></li>
+        <li class=" flex ml-3 hover:bg-gray-300 hover:rounded-[2vw]"><i class="fa-regular fa-clock mt-1"></i><p class="ml-2 ">Recent</p></li>
+        <li class=" flex ml-3 hover:bg-gray-300 hover:rounded-[2vw]"><i class="fa-regular fa-star mt-1"></i><p class="ml-2">Storage</p></li>
+    </ul>
+   </div>
+   <div>
+     <ul class="flex flex-col gap-2">
+        <li class=" flex ml-3 hover:bg-gray-300 hover:rounded-[2vw] "><i class="fa-solid fa-octagon mt-1"></i><p class="text-[15px] ml-2">Spame</p></li>
+        <li class=" flex ml-3 hover:bg-gray-300 hover:rounded-[2vw]"><i class="fa-solid fa-trash mt-1"></i></i><p class="ml-2 ">Trash</p></li>
+        <li class=" flex ml-3 hover:bg-gray-300 hover:rounded-[2vw]"><i class="fa-regular fa-cloud mt-1"></i><p class="ml-2">Storage</p></li>
+        <progress id="file" value="70" max="100"></progress>
+        <p>5 GB of 15 GB used</p>
+        <button class="text-blue-700  h-10 w-45 mt-1  text-center justify-center items-center flex  rounded-full border-[0.1px] border-gray-300">Get More Storage</button>
+    </ul>
+   </div>
+   </div>
+   <!--left side complete-->
+
+  <div class="ml-20 mt-7 flex flex-col">
+     <div class=" text-2xl">Welcome to Drive</div>
+     <div class="flex gap-2 mt-5 "><i class="fa-solid fa-angle-right mt-1.5"></i><p>Suggested folders</p></div>
+    <div class="flex gap-240  mt-5  "><div class="flex gap-2 "><i class="fa-solid fa-angle-down mt-1.5"></i><p>Suggested files</p></div> <div class="border-[0.1px] border-gray-800 justify-between h-7 w-25 rounded-full border-" ><ul class="justify-between flex p-0.5"><li><i class="fa-solid fa-list"></i></li>
+    <li><i class="fa-solid fa-box"></i></li></ul></div></div>
+
+        <!--box part -->
+
+     <div class="flex flex-wrap gap-5 h-[300px] w-[78vw] p-3">
+        <!--first box-->
+         <div class="bg-gray-100 h-[250px] w-[300px] border-1 border-gray-400 rounded-[1vw] hover:border-gray-300 hover:bg-gray-300 "><div class="flex ml-3 mt-3 justify-between "><div class="flex"><i class="fa-brands fa-html5 mt-1"></i><p>HTML </p></div><div class="mr-2"><i class="fa-solid fa-ellipsis-vertical"></i></div></div>
+         <div class="w-50 h-[5px] mt-3 ml-10"><img src="https://www.customguide.com/images/cover-images/google-drive.webp" alt="" class="h-30[px]"></div>
+
+            <hr class="mt-35">
+         <div class=" mt-2 ">
+            <ul class="flex gap-5">
+                <li class="text-2xl hover:bg-gray-900 hover:rounded-full hover:w-9 hover:h-9 items-center gap-20 ml-2"><p class="  bg-gray-500 rounded-full p-1 h-8 w-8 justify-center items-center flex">u</p></li>
+                <li > you opened.sep 18,2025 </li>
+            </ul>
+        </div>
+    </div>
+
+    <!--second box-->
+    <div class="bg-gray-100 h-[250px] w-[300px] border-1 border-gray-400 rounded-[1vw] hover:border-gray-200 hover:bg-gray-300"><div class="flex ml-3 mt-3 justify-between "><div class="flex"><i class="fa-brands fa-html5 mt-1"></i><p>HTML </p></div><div class="mr-2"><i class="fa-solid fa-ellipsis-vertical"></i></div></div>
+         <div class="w-50 h-[5px] mt-3 ml-10"><img src="https://www.groovypost.com/wp-content/uploads/2023/02/drive-show-file-size.png" alt="" class="h-[120px]"></div>
+
+            <hr class="mt-35">
+         <div class=" mt-2 ">
+            <ul class="flex gap-5">
+                <li class="text-2xl hover:bg-gray-900 hover:rounded-full hover:w-9 hover:h-9 items-center gap-20 ml-2"><p class="  bg-gray-500 rounded-full p-1 h-8 w-8 justify-center items-center flex">u</p></li>
+                <li > you opened.sep 18,2025 </li>
+            </ul>
+        </div>
+    </div>
+    <!--third box-->
+    <div class="bg-gray-100 h-[250px] w-[250px] border-1 border-gray-400 rounded-[1vw] hover:border-gray-200 hover:bg-gray-300"><div class="flex ml-3 mt-3 justify-between "><div class="flex"><i class="fa-brands fa-html5 mt-1"></i><p>HTML </p></div><div class="mr-2"><i class="fa-solid fa-ellipsis-vertical"></i></div></div>
+         <div class="w-50 h-[5px] mt-3 ml-7"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNp37aCJXdcF4YWj2woScUZad5Mlas4-Pucw&s" alt="" class="h-30[px]"></div>
+
+            <hr class="mt-35">
+         <div class=" mt-2 ">
+            <ul class="flex gap-5">
+                <li class="text-2xl hover:bg-gray-900 hover:rounded-full hover:w-9 hover:h-9 items-center gap-20 ml-2"><p class="  bg-gray-500 rounded-full p-1 h-8 w-8 justify-center items-center flex">u</p></li>
+                <li > you opened.sep 18,2025 </li>
+            </ul>
+        </div>
+    </div>
+    <!--fouth box-->
+    <div class="bg-gray-100 h-[250px] w-[250px] border-1 border-gray-400 rounded-[1vw] hover:border-gray-200 hover:bg-gray-300"><div class="flex ml-3 mt-3 justify-between "><div class="flex"><i class="fa-brands fa-html5 mt-1"></i><p>HTML </p></div><div class="mr-2"><i class="fa-solid fa-ellipsis-vertical"></i></div></div>
+         <div class="w-50 h-[5px] mt-3 ml-7"><img src="https://irisreading-media.s3-accelerate.amazonaws.com/2022/03/note-taking.jpg" alt="" class="h-30[px]"></div>
+
+            <hr class="mt-35">
+         <div class=" mt-2 ">
+            <ul class="flex gap-5">
+                <li class="text-2xl hover:bg-gray-900 hover:rounded-full hover:w-9 hover:h-9 items-center gap-20 ml-2"><p class="  bg-gray-500 rounded-full p-1 h-8 w-8 justify-center items-center flex">u</p></li>
+                <li > you opened.sep 18,2025 </li>
+            </ul>
+        </div>
+    </div>
+
+    <!--fifth box-->
+    <div class="bg-gray-100 h-[250px] w-[300px] border-1 border-gray-400 rounded-[1vw] hover:border-gray-200 hover:bg-gray-300 "><div class="flex ml-3 mt-3 justify-between "><div class="flex"><i class="fa-brands fa-html5 mt-1"></i><p>HTML </p></div><div class="mr-2"><i class="fa-solid fa-ellipsis-vertical"></i></div></div>
+         <div class="w-50 h-[5px] mt-3 ml-10"><img src="https://learnenglishteens.britishcouncil.org/sites/teens/files/field/image/RS261_157781379-hig.jpg" alt="" class="w-[280px]"></div>
+
+            <hr class="mt-35">
+         <div class=" mt-2 ">
+            <ul class="flex gap-5">
+                <li class="text-2xl hover:bg-gray-900 hover:rounded-full hover:w-9 hover:h-9 items-center gap-20 ml-2"><p class="  bg-gray-500 rounded-full p-1 h-8 w-8 justify-center items-center flex">u</p></li>
+                <li > you opened.sep 18,2025 </li>
+            </ul>
+        </div>
+    </div>
+<!-- sixth box-->
+ <div class="bg-gray-100 h-[250px] w-[250px] border-1 border-gray-400 rounded-[1vw] hover:border-gray-200  hover:bg-gray-300"><div class="flex ml-3 mt-3 justify-between "><div class="flex"><i class="fa-brands fa-html5 mt-1"></i><p>HTML </p></div><div class="mr-2"><i class="fa-solid fa-ellipsis-vertical"></i></div></div>
+         <div class="w-50 h-[5px] mt-3 ml-7"><img src="https://livingthegraylife.com/wp-content/uploads/2016/04/note-taking-tips-highlighting-close.jpg" alt="" class="h-30[px]"></div>
+
+            <hr class="mt-35">
+         <div class=" mt-2 ">
+            <ul class="flex gap-5">
+                <li class="text-2xl hover:bg-gray-900 hover:rounded-full hover:w-9 hover:h-9 items-center gap-20 ml-2"><p class="  bg-gray-500 rounded-full p-1 h-8 w-8 justify-center items-center flex">u</p></li>
+                <li > you opened.sep 18,2025 </li>
+            </ul>
+        </div>
+    </div>
+    <!--seventh box-->
+    <div class="bg-gray-100 h-[250px] w-[250px] border-1 border-gray-400 rounded-[1vw] hover:border-gray-200 hover:bg-gray-300 "><div class="flex ml-3 mt-3 justify-between "><div class="flex"><i class="fa-brands fa-html5 mt-1"></i><p>HTML </p></div><div class="mr-2"><i class="fa-solid fa-ellipsis-vertical"></i></div></div>
+         <div class="w-50 h-[5px] mt-3 ml-7"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_JeWNRF25RAZJIl_v8ndfZC3UM7tTqH6k1Q&s" alt="" class="h-30[px]"></div>
+
+            <hr class="mt-35">
+         <div class=" mt-2 ">
+            <ul class="flex gap-5">
+                <li class="text-2xl hover:bg-gray-900 hover:rounded-full hover:w-9 hover:h-9 items-center gap-20 ml-2"><p class="  bg-gray-500 rounded-full p-1 h-8 w-8 justify-center items-center flex">u</p></li>
+                <li > you opened.sep 18,2025 </li>
+            </ul>
+        </div>
+    </div>
+<!--eighth box-->
+<div class="bg-gray-100 h-[250px] w-[300px] border-1 border-gray-400 rounded-[1vw] hover:border-gray-200 hover:bg-gray-300"><div class="flex ml-3 mt-3 justify-between "><div class="flex"><i class="fa-brands fa-html5 mt-1"></i><p>HTML </p></div><div class="mr-2"><i class="fa-solid fa-ellipsis-vertical"></i></div></div>
+         <div class="w-50 h-[5px] mt-3 ml-10"><img src="https://www.customguide.com/images/cover-images/google-drive.webp" alt="" class="h-30[px]"></div>
+
+            <hr class="mt-35">
+         <div class=" mt-2 ">
+            <ul class="flex gap-5">
+                <li class="text-2xl hover:bg-gray-900 hover:rounded-full hover:w-9 hover:h-9 items-center gap-20 ml-2"><p class="  bg-gray-500 rounded-full p-1 h-8 w-8 justify-center items-center flex">u</p></li>
+                <li > you opened.sep 18,2025 </li>
+            </ul>
+        </div>
+    </div>
+    <!--nineth box-->
+    <div class="bg-gray-100 h-[250px] w-[300px] border-1 border-gray-400 rounded-[1vw] hover:border-gray-200 hover:bg-gray-300 "><div class="flex ml-3 mt-3 justify-between "><div class="flex"><i class="fa-brands fa-html5 mt-1"></i><p>HTML </p></div><div class="mr-2"><i class="fa-solid fa-ellipsis-vertical"></i></div></div>
+         <div class="w-50 h-[5px] mt-3 ml-10"><img src="https://www.customguide.com/images/cover-images/google-drive.webp" alt="" class="h-30[px]"></div>
+
+            <hr class="mt-35">
+         <div class=" mt-2 ">
+            <ul class="flex gap-5">
+                <li class="text-2xl hover:bg-gray-900 hover:rounded-full hover:w-9 hover:h-9 items-center gap-20 ml-2"><p class="  bg-gray-500 rounded-full p-1 h-8 w-8 justify-center items-center flex">u</p></li>
+                <li > you opened.sep 18,2025 </li>
+            </ul>
+        </div>
+    </div>
+     </div>
+
+  </div>
+  
+   
+ 
+
+</div>
+
+
+</body>
+</html>
